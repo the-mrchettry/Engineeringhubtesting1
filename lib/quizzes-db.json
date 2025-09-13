@@ -1,0 +1,2983 @@
+[
+  {
+    "id": "civil-engineering-level-5",
+    "title": "Civil Engineering 5th Level",
+    "description": "Quiz for 5th level Civil Engineering Loksewa preparation.",
+    "discipline": "Civil",
+    "image": "civil-engineering",
+    "displayStatus": "published",
+    "quizType": "main",
+    "questions": [
+      {
+        "id": "c1",
+        "question": "What is the minimum grade of concrete to be used in RCC work?",
+        "options": [
+          "M15",
+          "M20",
+          "M25",
+          "M30"
+        ],
+        "correctAnswer": "M20"
+      },
+      {
+        "id": "c2",
+        "question": "The slump test is performed to check the...",
+        "options": [
+          "Workability",
+          "Strength",
+          "Durability",
+          "Soundness"
+        ],
+        "correctAnswer": "Workability"
+      },
+      {
+        "id": "c3",
+        "question": "A simply supported beam carries a uniformly distributed load. The shape of the bending moment diagram will be...",
+        "options": [
+          "Rectangle",
+          "Triangle",
+          "Parabola",
+          "Trapezoid"
+        ],
+        "correctAnswer": "Parabola"
+      },
+      {
+        "id": "c4",
+        "question": "The process of providing smooth face and regular face to stones is known as",
+        "options": [
+          "Quarrying",
+          "Seasoning",
+          "Pitching",
+          "Dressing"
+        ],
+        "correctAnswer": "Dressing"
+      },
+      {
+        "id": "c5",
+        "question": "Which of the following is not a type of cement?",
+        "options": [
+          "Portland cement",
+          "High alumina cement",
+          "Blast furnace slag cement",
+          "Magnesium cement"
+        ],
+        "correctAnswer": "Magnesium cement"
+      },
+      {
+        "id": "c6",
+        "question": "The initial setting time of ordinary Portland cement should not be less than",
+        "options": [
+          "15 minutes",
+          "30 minutes",
+          "60 minutes",
+          "600 minutes"
+        ],
+        "correctAnswer": "30 minutes"
+      },
+      {
+        "id": "c7",
+        "question": "The standard size of a brick is",
+        "options": [
+          "19cm x 9cm x 9cm",
+          "20cm x 10cm x 10cm",
+          "22cm x 11.5cm x 7.5cm",
+          "23cm x 11.4cm x 7.6cm"
+        ],
+        "correctAnswer": "19cm x 9cm x 9cm"
+      },
+      {
+        "id": "c8",
+        "question": "Theodolite is an instrument used for measuring",
+        "options": [
+          "Horizontal angles only",
+          "Vertical angles only",
+          "Both horizontal and vertical angles",
+          "Distances only"
+        ],
+        "correctAnswer": "Both horizontal and vertical angles"
+      },
+      {
+        "id": "c9",
+        "question": "The line of collimation is",
+        "options": [
+          "The line joining the optical center of the objective and the center of the eyepiece",
+          "The line joining the intersection of cross-hairs and the optical center of the objective",
+          "The line passing through the center of the eyepiece and the center of the objective",
+          "The line passing through the intersection of cross-hairs and the center of the eyepiece"
+        ],
+        "correctAnswer": "The line joining the intersection of cross-hairs and the optical center of the objective"
+      },
+      {
+        "id": "c10",
+        "question": "The most reliable method of plotting a theodolite traverse is",
+        "options": [
+          "By consecutive co-ordinates",
+          "By independent co-ordinates",
+          "By plotting angles",
+          "By included angles"
+        ],
+        "correctAnswer": "By independent co-ordinates"
+      },
+      {
+        "id": "c11",
+        "question": "The RL of the point A which is on the floor is 100 m and back sight to it is 2.455 m. If the fore sight to the point B which is on the ceiling is 2.745 m, the RL of point B is",
+        "options": [
+          "99.710 m",
+          "100.290 m",
+          "102.745 m",
+          "105.200 m"
+        ],
+        "correctAnswer": "105.200 m"
+      },
+      {
+        "id": "c12",
+        "question": "The main principle of surveying is to work from",
+        "options": [
+          "Whole to part",
+          "Part to whole",
+          "Higher level to lower level",
+          "Lower level to higher level"
+        ],
+        "correctAnswer": "Whole to part"
+      },
+      {
+        "id": "c13",
+        "question": "Which of the following is an obstacle to chaining but not to ranging?",
+        "options": [
+          "River",
+          "Hill",
+          "Building",
+          "Dense forest"
+        ],
+        "correctAnswer": "River"
+      },
+      {
+        "id": "c14",
+        "question": "The size of a theodolite is specified by",
+        "options": [
+          "The diameter of the lower plate",
+          "The diameter of the upper plate",
+          "The length of the telescope",
+          "The diameter of the vertical circle"
+        ],
+        "correctAnswer": "The diameter of the lower plate"
+      },
+      {
+        "id": "c15",
+        "question": "In the prismatic compass, the zero of the graduated ring is located at",
+        "options": [
+          "North end",
+          "South end",
+          "East end",
+          "West end"
+        ],
+        "correctAnswer": "South end"
+      },
+      {
+        "id": "c16",
+        "question": "The unit of measurement for plastering is",
+        "options": [
+          "Cubic meter",
+          "Square meter",
+          "Running meter",
+          "Lump sum"
+        ],
+        "correctAnswer": "Square meter"
+      },
+      {
+        "id": "c17",
+        "question": "The amount of water required for 1 bag of cement is",
+        "options": [
+          "10 liters",
+          "20 liters",
+          "35 liters",
+          "40 liters"
+        ],
+        "correctAnswer": "35 liters"
+      },
+      {
+        "id": "c18",
+        "question": "The property of a material by which it can be beaten or rolled into thin sheets is called",
+        "options": [
+          "Elasticity",
+          "Plasticity",
+          "Ductility",
+          "Malleability"
+        ],
+        "correctAnswer": "Malleability"
+      },
+      {
+        "id": "c19",
+        "question": "The compressive strength of M20 grade concrete is",
+        "options": [
+          "15 N/mm2",
+          "20 N/mm2",
+          "25 N/mm2",
+          "30 N/mm2"
+        ],
+        "correctAnswer": "20 N/mm2"
+      },
+      {
+        "id": "c20",
+        "question": "The specific gravity of cement is generally",
+        "options": [
+          "2.55",
+          "2.75",
+          "2.95",
+          "3.15"
+        ],
+        "correctAnswer": "3.15"
+      },
+      {
+        "id": "c21",
+        "question": "A well-graded soil has a coefficient of uniformity (Cu) greater than",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctAnswer": "6"
+      },
+      {
+        "id": "c22",
+        "question": "The shear strength of a soil is determined by",
+        "options": [
+          "Direct shear test",
+          "Triaxial shear test",
+          "Vane shear test",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "c23",
+        "question": "The bearing capacity of a soil can be improved by",
+        "options": [
+          "Increasing the depth of foundation",
+          "Compacting the soil",
+          "Draining the soil",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "c24",
+        "question": "The most common type of foundation used for buildings is",
+        "options": [
+          "Spread footing",
+          "Pile foundation",
+          "Raft foundation",
+          "Well foundation"
+        ],
+        "correctAnswer": "Spread footing"
+      },
+      {
+        "id": "c25",
+        "question": "The purpose of a damp-proof course (DPC) is to prevent",
+        "options": [
+          "Termites",
+          "Dampness",
+          "Cracks",
+          "Settlement"
+        ],
+        "correctAnswer": "Dampness"
+      },
+      {
+        "id": "c26",
+        "question": "The minimum thickness of a load-bearing wall is",
+        "options": [
+          "10 cm",
+          "20 cm",
+          "30 cm",
+          "40 cm"
+        ],
+        "correctAnswer": "20 cm"
+      },
+      {
+        "id": "c27",
+        "question": "The vertical members of a door frame are called",
+        "options": [
+          "Mullions",
+          "Transoms",
+          "Jambs",
+          "Sills"
+        ],
+        "correctAnswer": "Jambs"
+      },
+      {
+        "id": "c28",
+        "question": "The horizontal timber pieces placed at the top and bottom of a roof truss are",
+        "options": [
+          "Rafters",
+          "Purlins",
+          "Struts",
+          "Ties"
+        ],
+        "correctAnswer": "Purlins"
+      },
+      {
+        "id": "c29",
+        "question": "The pipe used to carry discharge from sanitary fittings is called",
+        "options": [
+          "Waste pipe",
+          "Soil pipe",
+          "Vent pipe",
+          "Anti-siphonage pipe"
+        ],
+        "correctAnswer": "Soil pipe"
+      },
+      {
+        "id": "c30",
+        "question": "The maximum permissible limit for fluorides in drinking water is",
+        "options": [
+          "0.5 mg/l",
+          "1.0 mg/l",
+          "1.5 mg/l",
+          "2.0 mg/l"
+        ],
+        "correctAnswer": "1.5 mg/l"
+      },
+      {
+        "id": "c31",
+        "question": "The most suitable section for a steel beam is",
+        "options": [
+          "I-section",
+          "T-section",
+          "L-section",
+          "Channel section"
+        ],
+        "correctAnswer": "I-section"
+      },
+      {
+        "id": "c32",
+        "question": "The effective length of a column with one end fixed and the other end free is",
+        "options": [
+          "L",
+          "L/2",
+          "2L",
+          "L/√2"
+        ],
+        "correctAnswer": "2L"
+      },
+      {
+        "id": "c33",
+        "question": "The ratio of lateral strain to longitudinal strain is called",
+        "options": [
+          "Poisson's ratio",
+          "Young's modulus",
+          "Bulk modulus",
+          "Shear modulus"
+        ],
+        "correctAnswer": "Poisson's ratio"
+      },
+      {
+        "id": "c34",
+        "question": "The point of contraflexure is a point where",
+        "options": [
+          "Bending moment is maximum",
+          "Bending moment is minimum",
+          "Bending moment changes sign",
+          "Shear force is zero"
+        ],
+        "correctAnswer": "Bending moment changes sign"
+      },
+      {
+        "id": "c35",
+        "question": "For a cantilever beam with a point load at the free end, the maximum bending moment occurs at",
+        "options": [
+          "Free end",
+          "Fixed end",
+          "Mid-span",
+          "Point of application of load"
+        ],
+        "correctAnswer": "Fixed end"
+      },
+      {
+        "id": "c36",
+        "question": "The unit of viscosity is",
+        "options": [
+          "N/m2",
+          "N-s/m2",
+          "m2/s",
+          "None of the above"
+        ],
+        "correctAnswer": "N-s/m2"
+      },
+      {
+        "id": "c37",
+        "question": "Bernoulli’s equation is based on the principle of conservation of",
+        "options": [
+          "Mass",
+          "Momentum",
+          "Energy",
+          "None of the above"
+        ],
+        "correctAnswer": "Energy"
+      },
+      {
+        "id": "c38",
+        "question": "The hydraulic gradient line (HGL) is always",
+        "options": [
+          "Above the energy grade line (EGL)",
+          "Below the energy grade line (EGL)",
+          "Equal to the energy grade line (EGL)",
+          "None of the above"
+        ],
+        "correctAnswer": "Below the energy grade line (EGL)"
+      },
+      {
+        "id": "c39",
+        "question": "The purpose of a surge tank in a pipeline is to",
+        "options": [
+          "Reduce friction losses",
+          "Prevent water hammer",
+          "Increase the flow rate",
+          "Store water"
+        ],
+        "correctAnswer": "Prevent water hammer"
+      },
+      {
+        "id": "c40",
+        "question": "The discharge over a rectangular weir is proportional to",
+        "options": [
+          "H",
+          "H^(3/2)",
+          "H^(5/2)",
+          "H^(1/2)"
+        ],
+        "correctAnswer": "H^(3/2)"
+      },
+      {
+        "id": "c41",
+        "question": "A road gradient is expressed as a ratio of",
+        "options": [
+          "Vertical rise to horizontal distance",
+          "Horizontal distance to vertical rise",
+          "Vertical rise to inclined distance",
+          "Inclined distance to vertical rise"
+        ],
+        "correctAnswer": "Vertical rise to horizontal distance"
+      },
+      {
+        "id": "c42",
+        "question": "The super-elevation on a horizontal curve is provided to counteract",
+        "options": [
+          "Centrifugal force",
+          "Frictional force",
+          "Gravitational force",
+          "All of the above"
+        ],
+        "correctAnswer": "Centrifugal force"
+      },
+      {
+        "id": "c43",
+        "question": "The desirable width of carriageway for a single lane road is",
+        "options": [
+          "2.5 m",
+          "3.75 m",
+          "7.0 m",
+          "7.5 m"
+        ],
+        "correctAnswer": "3.75 m"
+      },
+      {
+        "id": "c44",
+        "question": "The process of determining the elevations of points on the surface of the earth is called",
+        "options": [
+          "Levelling",
+          "Traversing",
+          "Contouring",
+          "Ranging"
+        ],
+        "correctAnswer": "Levelling"
+      },
+      {
+        "id": "c45",
+        "question": "A contour line is a line joining points of equal",
+        "options": [
+          "Elevation",
+          "Latitude",
+          "Longitude",
+          "Bearing"
+        ],
+        "correctAnswer": "Elevation"
+      },
+      {
+        "id": "c46",
+        "question": "The liquid limit and plastic limit exist in",
+        "options": [
+          "Sandy soils",
+          "Silty soils",
+          "Clayey soils",
+          "Gravelly soils"
+        ],
+        "correctAnswer": "Clayey soils"
+      },
+      {
+        "id": "c47",
+        "question": "The seepage through an earthen dam is controlled by providing a",
+        "options": [
+          "Rock toe",
+          "Horizontal filter",
+          "Chimney drain",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "c48",
+        "question": "The process of turning the telescope about the vertical axis in the horizontal plane is called",
+        "options": [
+          "Swinging",
+          "Transiting",
+          "Plunging",
+          "Reversing"
+        ],
+        "correctAnswer": "Swinging"
+      },
+      {
+        "id": "c49",
+        "question": "The value of one cubic meter of cement concrete (1:2:4) is approximately",
+        "options": [
+          "Rs. 3000",
+          "Rs. 4000",
+          "Rs. 5000",
+          "Rs. 6000"
+        ],
+        "correctAnswer": "Rs. 6000"
+      },
+      {
+        "id": "c50",
+        "question": "The first reading taken on a levelling staff is called",
+        "options": [
+          "Back sight",
+          "Fore sight",
+          "Intermediate sight",
+          "Change point"
+        ],
+        "correctAnswer": "Back sight"
+      }
+    ]
+  },
+  {
+    "id": "geomatics-engineering-level-5",
+    "title": "Geomatics Engineering 5th Level",
+    "description": "Quiz for 5th level Geomatics Engineering Loksewa preparation.",
+    "discipline": "Geomatics",
+    "image": "geomatics-engineering",
+    "displayStatus": "published",
+    "quizType": "main",
+    "questions": [
+      {
+        "id": "g1",
+        "question": "Which instrument is used for measuring horizontal and vertical angles?",
+        "options": [
+          "Dumpy Level",
+          "Theodolite",
+          "Total Station",
+          "Prismatic Compass"
+        ],
+        "correctAnswer": "Theodolite"
+      },
+      {
+        "id": "g2",
+        "question": "What does GIS stand for?",
+        "options": [
+          "Geographic Information System",
+          "Global Information System",
+          "Geological Information Service",
+          "Global Internet Service"
+        ],
+        "correctAnswer": "Geographic Information System"
+      },
+      {
+        "id": "g3",
+        "question": "GPS stands for",
+        "options": [
+          "Global Positioning System",
+          "Geographical Positioning System",
+          "Global Position Standard",
+          "Geodetic Positioning System"
+        ],
+        "correctAnswer": "Global Positioning System"
+      },
+      {
+        "id": "g4",
+        "question": "Remote sensing uses which of the following to get information?",
+        "options": [
+          "Electromagnetic Radiation",
+          "Sound Waves",
+          "Seismic Waves",
+          "Gravity"
+        ],
+        "correctAnswer": "Electromagnetic Radiation"
+      },
+      {
+        "id": "g5",
+        "question": "Photogrammetry is the science of making measurements from",
+        "options": [
+          "Maps",
+          "Photographs",
+          "Satellites",
+          "Ground surveys"
+        ],
+        "correctAnswer": "Photographs"
+      },
+      {
+        "id": "g6",
+        "question": "What is a key component of a Total Station?",
+        "options": [
+          "EDM",
+          "Plumbob",
+          "Compass",
+          "Tripod"
+        ],
+        "correctAnswer": "EDM"
+      },
+      {
+        "id": "g7",
+        "question": "What type of projection is UTM?",
+        "options": [
+          "Cylindrical",
+          "Conic",
+          "Azimuthal",
+          "Transverse Mercator"
+        ],
+        "correctAnswer": "Transverse Mercator"
+      },
+      {
+        "id": "g8",
+        "question": "In surveying, what does 'backsight' refer to?",
+        "options": [
+          "A reading on a point of unknown elevation",
+          "A reading on a point of known elevation",
+          "A forward reading",
+          "A final reading"
+        ],
+        "correctAnswer": "A reading on a point of known elevation"
+      },
+      {
+        "id": "g9",
+        "question": "What is the primary purpose of a 'check level'?",
+        "options": [
+          "To establish new benchmarks",
+          "To verify the accuracy of previous leveling work",
+          "To measure horizontal distances",
+          "To set out curves"
+        ],
+        "correctAnswer": "To verify the accuracy of previous leveling work"
+      },
+      {
+        "id": "g10",
+        "question": "Which of these is a vector data format in GIS?",
+        "options": [
+          "Raster",
+          "Shapefile",
+          "TIFF",
+          "JPEG"
+        ],
+        "correctAnswer": "Shapefile"
+      },
+      {
+        "id": "g11",
+        "question": "The art of determining the relative positions of points on, above, or beneath the surface of the earth is called:",
+        "options": [
+          "Geology",
+          "Surveying",
+          "Geography",
+          "Cartography"
+        ],
+        "correctAnswer": "Surveying"
+      },
+      {
+        "id": "g12",
+        "question": "What is the process of establishing intermediate points on a straight line between two fixed points?",
+        "options": [
+          "Ranging",
+          "Levelling",
+          "Traversing",
+          "Contouring"
+        ],
+        "correctAnswer": "Ranging"
+      },
+      {
+        "id": "g13",
+        "question": "Which type of error is compensated by taking both face-left and face-right observations?",
+        "options": [
+          "Personal error",
+          "Natural error",
+          "Instrumental error",
+          "Systematic error"
+        ],
+        "correctAnswer": "Instrumental error"
+      },
+      {
+        "id": "g14",
+        "question": "The difference between the magnetic north and true north is known as:",
+        "options": [
+          "Declination",
+          "Dip",
+          "Azimuth",
+          "Bearing"
+        ],
+        "correctAnswer": "Declination"
+      },
+      {
+        "id": "g15",
+        "question": "What is the term for an imaginary line on the ground joining points of equal elevation?",
+        "options": [
+          "Contour interval",
+          "Contour gradient",
+          "Contour line",
+          "Horizontal equivalent"
+        ],
+        "correctAnswer": "Contour line"
+      },
+      {
+        "id": "g16",
+        "question": "In remote sensing, what does NDVI stand for?",
+        "options": [
+          "Normalized Difference Vegetation Index",
+          "Natural Density Vegetation Index",
+          "Normalized Density Vegetation Index",
+          "Near-infrared Difference Vegetation Index"
+        ],
+        "correctAnswer": "Normalized Difference Vegetation Index"
+      },
+      {
+        "id": "g17",
+        "question": "Which satellite system is operated by the European Union?",
+        "options": [
+          "GPS",
+          "GLONASS",
+          "Galileo",
+          "BeiDou"
+        ],
+        "correctAnswer": "Galileo"
+      },
+      {
+        "id": "g18",
+        "question": "The process of converting raster data to vector data is called:",
+        "options": [
+          "Rasterization",
+          "Vectorization",
+          "Digitization",
+          "Scanning"
+        ],
+        "correctAnswer": "Vectorization"
+      },
+      {
+        "id": "g19",
+        "question": "A map scale of 1:1000 means that 1 cm on the map represents:",
+        "options": [
+          "1 meter on the ground",
+          "10 meters on the ground",
+          "100 meters on the ground",
+          "1 kilometer on the ground"
+        ],
+        "correctAnswer": "10 meters on the ground"
+      },
+      {
+        "id": "g20",
+        "question": "What is the primary function of a geoid?",
+        "options": [
+          "It is the true shape of the Earth",
+          "It is a reference surface for elevations",
+          "It is a model for magnetic fields",
+          "It is used for latitude calculations"
+        ],
+        "correctAnswer": "It is a reference surface for elevations"
+      },
+      {
+        "id": "g21",
+        "question": "Which of these is NOT a primary color in the additive color model (RGB)?",
+        "options": [
+          "Red",
+          "Green",
+          "Blue",
+          "Yellow"
+        ],
+        "correctAnswer": "Yellow"
+      },
+      {
+        "id": "g22",
+        "question": "What is 'spatial resolution' in remote sensing?",
+        "options": [
+          "The time it takes for a satellite to revisit a location",
+          "The range of wavelengths the sensor can detect",
+          "The size of the smallest feature that can be detected",
+          "The ability to distinguish between different brightness levels"
+        ],
+        "correctAnswer": "The size of the smallest feature that can be detected"
+      },
+      {
+        "id": "g23",
+        "question": "A closed traverse should have a sum of interior angles equal to:",
+        "options": [
+          "(n-2) * 180°",
+          "(2n-4) * 90°",
+          "(n+2) * 180°",
+          "(2n+4) * 90°"
+        ],
+        "correctAnswer": "(2n-4) * 90°"
+      },
+      {
+        "id": "g24",
+        "question": "What is 'parallax' in photogrammetry?",
+        "options": [
+          "The distortion at the edge of a photo",
+          "The apparent shift in the position of an object due to a change in the point of observation",
+          "The process of correcting for lens distortion",
+          "The overlap between adjacent aerial photos"
+        ],
+        "correctAnswer": "The apparent shift in the position of an object due to a change in the point of observation"
+      },
+      {
+        "id": "g25",
+        "question": "Which type of GIS analysis involves creating a buffer zone around a feature?",
+        "options": [
+          "Overlay analysis",
+          "Network analysis",
+          "Proximity analysis",
+          "Surface analysis"
+        ],
+        "correctAnswer": "Proximity analysis"
+      },
+      {
+        "id": "g26",
+        "question": "The 'Principle of Least Squares' is used for:",
+        "options": [
+          "Traverse adjustment",
+          "Curve setting",
+          "Levelling",
+          "Contouring"
+        ],
+        "correctAnswer": "Traverse adjustment"
+      },
+      {
+        "id": "g27",
+        "question": "The vertical distance between two consecutive contours is called:",
+        "options": [
+          "Horizontal equivalent",
+          "Contour interval",
+          "Contour gradient",
+          "Vertical equivalent"
+        ],
+        "correctAnswer": "Contour interval"
+      },
+      {
+        "id": "g28",
+        "question": "In GPS, how many satellites are required for a 3D position fix?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctAnswer": "4"
+      },
+      {
+        "id": "g29",
+        "question": "What is the purpose of a 'fly' in photogrammetry?",
+        "options": [
+          "To calibrate the camera",
+          "To capture stereo pairs of images",
+          "To plan the flight path",
+          "To measure ground control points"
+        ],
+        "correctAnswer": "To capture stereo pairs of images"
+      },
+      {
+        "id": "g30",
+        "question": "Which GIS tool would you use to combine two different map layers?",
+        "options": [
+          "Buffer",
+          "Clip",
+          "Intersect",
+          "Merge"
+        ],
+        "correctAnswer": "Intersect"
+      },
+      {
+        "id": "g31",
+        "question": "What does a cadastral map show?",
+        "options": [
+          "Topography",
+          "Land ownership boundaries",
+          "Geology",
+          "Weather patterns"
+        ],
+        "correctAnswer": "Land ownership boundaries"
+      },
+      {
+        "id": "g32",
+        "question": "Which part of a theodolite allows for fine adjustment of the horizontal angle?",
+        "options": [
+          "Lower clamp screw",
+          "Upper clamp screw",
+          "Upper tangent screw",
+          "Lower tangent screw"
+        ],
+        "correctAnswer": "Upper tangent screw"
+      },
+      {
+        "id": "g33",
+        "question": "What is 'georeferencing'?",
+        "options": [
+          "Adding a legend to a map",
+          "Aligning geographic data to a known coordinate system",
+          "Creating a 3D model",
+          "Changing map projection"
+        ],
+        "correctAnswer": "Aligning geographic data to a known coordinate system"
+      },
+      {
+        "id": "g34",
+        "question": "The method of surveying in which a series of connected lines are measured is called:",
+        "options": [
+          "Triangulation",
+          "Traversing",
+          "Trilateration",
+          "Levelling"
+        ],
+        "correctAnswer": "Traversing"
+      },
+      {
+        "id": "g35",
+        "question": "Passive remote sensing systems rely on:",
+        "options": [
+          "Their own source of energy",
+          "The sun's energy",
+          "Geothermal energy",
+          "Microwave energy"
+        ],
+        "correctAnswer": "The sun's energy"
+      },
+      {
+        "id": "g36",
+        "question": "What is an orthophoto?",
+        "options": [
+          "A raw aerial photograph",
+          "A photograph with perspective distortion removed",
+          "A satellite image",
+          "A hand-drawn map"
+        ],
+        "correctAnswer": "A photograph with perspective distortion removed"
+      },
+      {
+        "id": "g37",
+        "question": "The WGS84 is an example of a:",
+        "options": [
+          "Map projection",
+          "Coordinate system",
+          "Geodetic datum",
+          "Surveying instrument"
+        ],
+        "correctAnswer": "Geodetic datum"
+      },
+      {
+        "id": "g38",
+        "question": "Which type of curve is commonly used in road design to connect two straight sections?",
+        "options": [
+          "Simple curve",
+          "Compound curve",
+          "Reverse curve",
+          "Spiral curve"
+        ],
+        "correctAnswer": "Simple curve"
+      },
+      {
+        "id": "g39",
+        "question": "What is LiDAR an acronym for?",
+        "options": [
+          "Light Detection and Ranging",
+          "Laser Imaging, Detection, and Ranging",
+          "Light Direction and Reflection",
+          "Laser Doppler and Radar"
+        ],
+        "correctAnswer": "Light Detection and Ranging"
+      },
+      {
+        "id": "g40",
+        "question": "The process of correcting for atmospheric effects in satellite imagery is called:",
+        "options": [
+          "Geometric correction",
+          "Radiometric correction",
+          "Atmospheric correction",
+          "Image enhancement"
+        ],
+        "correctAnswer": "Atmospheric correction"
+      },
+      {
+        "id": "g41",
+        "question": "A 'benchmark' in surveying is a:",
+        "options": [
+          "Temporary survey marker",
+          "Point of known elevation",
+          "The starting point of a traverse",
+          "A boundary stone"
+        ],
+        "correctAnswer": "Point of known elevation"
+      },
+      {
+        "id": "g42",
+        "question": "Which GIS data model is best for representing continuous data like elevation?",
+        "options": [
+          "Vector",
+          "Raster",
+          "TIN",
+          "Network"
+        ],
+        "correctAnswer": "Raster"
+      },
+      {
+        "id": "g43",
+        "question": "The process of finding the difference in elevation between two points is called:",
+        "options": [
+          "Differential levelling",
+          "Profile levelling",
+          "Reciprocal levelling",
+          "Trigonometric levelling"
+        ],
+        "correctAnswer": "Differential levelling"
+      },
+      {
+        "id": "g44",
+        "question": "What is the main advantage of using a Total Station over a theodolite?",
+        "options": [
+          "Higher accuracy",
+          "Measures distances electronically",
+          "Lighter weight",
+          "Easier to set up"
+        ],
+        "correctAnswer": "Measures distances electronically"
+      },
+      {
+        "id": "g45",
+        "question": "In cartography, generalization is the process of:",
+        "options": [
+          "Making a map more detailed",
+          "Simplifying map content for a given scale",
+          "Adding more colors to a map",
+          "Changing the map's coordinate system"
+        ],
+        "correctAnswer": "Simplifying map content for a given scale"
+      },
+      {
+        "id": "g46",
+        "question": "What is the name of the vertical line that passes through the center of the Earth?",
+        "options": [
+          "Plumb line",
+          "Axis of rotation",
+          "Equator",
+          "Meridian"
+        ],
+        "correctAnswer": "Plumb line"
+      },
+      {
+        "id": "g47",
+        "question": "Which sensor is commonly used to measure the spectral signature of a feature?",
+        "options": [
+          "Spectrometer",
+          "Altimeter",
+          "Magnetometer",
+          "Gravimeter"
+        ],
+        "correctAnswer": "Spectrometer"
+      },
+      {
+        "id": "g48",
+        "question": "An 'isogonic line' connects points of equal:",
+        "options": [
+          "Elevation",
+          "Pressure",
+          "Temperature",
+          "Magnetic declination"
+        ],
+        "correctAnswer": "Magnetic declination"
+      },
+      {
+        "id": "g49",
+        "question": "Which method is used to determine the area of an irregular boundary?",
+        "options": [
+          "Simpson's rule",
+          "Trapezoidal rule",
+          "Both A and B",
+          "Mid-ordinate rule"
+        ],
+        "correctAnswer": "Both A and B"
+      },
+      {
+        "id": "g50",
+        "question": "What is the primary output of a GIS?",
+        "options": [
+          "A map",
+          "A database",
+          "A report",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      }
+    ]
+  },
+  {
+    "id": "mechanical-engineering-level-5",
+    "title": "Mechanical Engineering 5th level",
+    "description": "Quiz for 5th level Mechanical Engineering Loksewa preparation.",
+    "discipline": "Mechanical",
+    "image": "mechanical-engineering",
+    "displayStatus": "published",
+    "quizType": "main",
+    "questions": [
+      {
+        "id": "m1",
+        "question": "The First Law of Thermodynamics is based on the principle of conservation of...",
+        "options": [
+          "Mass",
+          "Momentum",
+          "Energy",
+          "Charge"
+        ],
+        "correctAnswer": "Energy"
+      },
+      {
+        "id": "m2",
+        "question": "Which material has the highest thermal conductivity?",
+        "options": [
+          "Copper",
+          "Aluminum",
+          "Silver",
+          "Gold"
+        ],
+        "correctAnswer": "Silver"
+      },
+      {
+        "id": "m3",
+        "question": "A Carnot cycle consists of:",
+        "options": [
+          "Two isothermal and two adiabatic processes",
+          "Two isobaric and two isochoric processes",
+          "Two isothermal and two isobaric processes",
+          "Two adiabatic and two isochoric processes"
+        ],
+        "correctAnswer": "Two isothermal and two adiabatic processes"
+      },
+      {
+        "id": "m4",
+        "question": "The property of a fluid that resists flow is called:",
+        "options": [
+          "Density",
+          "Viscosity",
+          "Surface tension",
+          "Compressibility"
+        ],
+        "correctAnswer": "Viscosity"
+      },
+      {
+        "id": "m5",
+        "question": "Which of the following is a type of gear?",
+        "options": [
+          "Spur",
+          "Bevel",
+          "Worm",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "m6",
+        "question": "Stress is defined as:",
+        "options": [
+          "Force per unit area",
+          "Change in length per unit length",
+          "Force times distance",
+          "Mass times acceleration"
+        ],
+        "correctAnswer": "Force per unit area"
+      },
+      {
+        "id": "m7",
+        "question": "Hooke's Law states that stress is proportional to:",
+        "options": [
+          "Strain",
+          "Force",
+          "Area",
+          "Length"
+        ],
+        "correctAnswer": "Strain"
+      },
+      {
+        "id": "m8",
+        "question": "The process of improving the hardness of steel by heating and then rapid cooling is called:",
+        "options": [
+          "Annealing",
+          "Normalizing",
+          "Quenching",
+          "Tempering"
+        ],
+        "correctAnswer": "Quenching"
+      },
+      {
+        "id": "m9",
+        "question": "Which of the following is a renewable energy source?",
+        "options": [
+          "Coal",
+          "Natural Gas",
+          "Solar",
+          "Nuclear"
+        ],
+        "correctAnswer": "Solar"
+      },
+      {
+        "id": "m10",
+        "question": "A device that converts heat energy into mechanical work is called a:",
+        "options": [
+          "Refrigerator",
+          "Heat engine",
+          "Pump",
+          "Compressor"
+        ],
+        "correctAnswer": "Heat engine"
+      },
+      {
+        "id": "m11",
+        "question": "The efficiency of a Carnot engine depends on:",
+        "options": [
+          "The working substance",
+          "The temperatures of the source and sink",
+          "The size of the engine",
+          "The speed of the engine"
+        ],
+        "correctAnswer": "The temperatures of the source and sink"
+      },
+      {
+        "id": "m12",
+        "question": "Which of these is a unit of pressure?",
+        "options": [
+          "Pascal",
+          "Newton",
+          "Joule",
+          "Watt"
+        ],
+        "correctAnswer": "Pascal"
+      },
+      {
+        "id": "m13",
+        "question": "The main component of brass is:",
+        "options": [
+          "Copper and Zinc",
+          "Copper and Tin",
+          "Iron and Carbon",
+          "Aluminum and Magnesium"
+        ],
+        "correctAnswer": "Copper and Zinc"
+      },
+      {
+        "id": "m14",
+        "question": "What is the primary function of a piston in an IC engine?",
+        "options": [
+          "To transfer force from expanding gas to the crankshaft",
+          "To open and close valves",
+          "To mix fuel and air",
+          "To ignite the fuel"
+        ],
+        "correctAnswer": "To transfer force from expanding gas to the crankshaft"
+      },
+      {
+        "id": "m15",
+        "question": "The Otto cycle is the ideal cycle for:",
+        "options": [
+          "Diesel engines",
+          "Gas turbines",
+          "Spark-ignition engines",
+          "Steam engines"
+        ],
+        "correctAnswer": "Spark-ignition engines"
+      },
+      {
+        "id": "m16",
+        "question": "Fluid dynamics is the study of:",
+        "options": [
+          "Fluids at rest",
+          "Fluids in motion",
+          "The properties of fluids",
+          "The chemistry of fluids"
+        ],
+        "correctAnswer": "Fluids in motion"
+      },
+      {
+        "id": "m17",
+        "question": "Bernoulli's principle relates fluid speed to:",
+        "options": [
+          "Pressure and potential energy",
+          "Temperature and density",
+          "Viscosity and surface tension",
+          "Mass and volume"
+        ],
+        "correctAnswer": "Pressure and potential energy"
+      },
+      {
+        "id": "m18",
+        "question": "What does a lathe machine do?",
+        "options": [
+          "Drilling",
+          "Milling",
+          "Turning",
+          "Grinding"
+        ],
+        "correctAnswer": "Turning"
+      },
+      {
+        "id": "m19",
+        "question": "Welding is a process that joins materials by:",
+        "options": [
+          "Using fasteners",
+          "Using adhesives",
+          "Melting the workpieces and adding a filler material",
+          "Pressing them together"
+        ],
+        "correctAnswer": "Melting the workpieces and adding a filler material"
+      },
+      {
+        "id": "m20",
+        "question": "The ability of a material to absorb energy and deform plastically without fracturing is known as:",
+        "options": [
+          "Hardness",
+          "Strength",
+          "Toughness",
+          "Stiffness"
+        ],
+        "correctAnswer": "Toughness"
+      },
+      {
+        "id": "m21",
+        "question": "Which of the following is a type of bearing?",
+        "options": [
+          "Ball bearing",
+          "Roller bearing",
+          "Journal bearing",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "m22",
+        "question": "A simple machine that uses a wheel and a rope to lift heavy objects is a:",
+        "options": [
+          "Lever",
+          "Pulley",
+          "Inclined plane",
+          "Wedge"
+        ],
+        "correctAnswer": "Pulley"
+      },
+      {
+        "id": "m23",
+        "question": "What is the function of a lubricant?",
+        "options": [
+          "To increase friction",
+          "To reduce wear and friction",
+          "To increase heat",
+          "To cause corrosion"
+        ],
+        "correctAnswer": "To reduce wear and friction"
+      },
+      {
+        "id": "m24",
+        "question": "The process of heat transfer through direct contact is called:",
+        "options": [
+          "Conduction",
+          "Convection",
+          "Radiation",
+          "Advection"
+        ],
+        "correctAnswer": "Conduction"
+      },
+      {
+        "id": "m25",
+        "question": "The specific heat capacity of a substance is the amount of heat required to raise the temperature of:",
+        "options": [
+          "1 kg of the substance by 1°C",
+          "The entire substance by 1°C",
+          "1 gram of the substance by 10°C",
+          "1 kg of water by 1°C"
+        ],
+        "correctAnswer": "1 kg of the substance by 1°C"
+      },
+      {
+        "id": "m26",
+        "question": "A venturimeter is used to measure:",
+        "options": [
+          "Pressure",
+          "Velocity",
+          "Flow rate",
+          "Viscosity"
+        ],
+        "correctAnswer": "Flow rate"
+      },
+      {
+        "id": "m27",
+        "question": "What is the purpose of a flywheel in an engine?",
+        "options": [
+          "To store rotational energy",
+          "To cool the engine",
+          "To reduce noise",
+          "To filter oil"
+        ],
+        "correctAnswer": "To store rotational energy"
+      },
+      {
+        "id": "m28",
+        "question": "Creep is the tendency of a solid material to:",
+        "options": [
+          "Deform permanently under the influence of mechanical stresses",
+          "Return to its original shape after deformation",
+          "Fracture suddenly",
+          "Become harder over time"
+        ],
+        "correctAnswer": "Deform permanently under the influence of mechanical stresses"
+      },
+      {
+        "id": "m29",
+        "question": "Which manufacturing process involves pouring molten metal into a mold?",
+        "options": [
+          "Forging",
+          "Casting",
+          "Extrusion",
+          "Rolling"
+        ],
+        "correctAnswer": "Casting"
+      },
+      {
+        "id": "m30",
+        "question": "The Second Law of Thermodynamics deals with:",
+        "options": [
+          "Entropy and the direction of heat flow",
+          "Conservation of energy",
+          "Absolute zero temperature",
+          "Conservation of mass"
+        ],
+        "correctAnswer": "Entropy and the direction of heat flow"
+      },
+      {
+        "id": "m31",
+        "question": "What is the main function of a gearbox in a car?",
+        "options": [
+          "To change the vehicle's speed and torque",
+          "To steer the vehicle",
+          "To brake the vehicle",
+          "To cool the engine"
+        ],
+        "correctAnswer": "To change the vehicle's speed and torque"
+      },
+      {
+        "id": "m32",
+        "question": "The property of a material to resist scratching or indentation is called:",
+        "options": [
+          "Hardness",
+          "Toughness",
+          "Strength",
+          "Ductility"
+        ],
+        "correctAnswer": "Hardness"
+      },
+      {
+        "id": "m33",
+        "question": "In a four-stroke engine, how many revolutions of the crankshaft are required to complete one cycle?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correctAnswer": "Two"
+      },
+      {
+        "id": "m34",
+        "question": "What is the 'ultimate tensile strength' of a material?",
+        "options": [
+          "The stress at which it begins to deform plastically",
+          "The maximum stress it can withstand while being stretched or pulled",
+          "The stress at which it fractures",
+          "The stress required to cause a specific amount of strain"
+        ],
+        "correctAnswer": "The maximum stress it can withstand while being stretched or pulled"
+      },
+      {
+        "id": "m35",
+        "question": "Heat transfer by the movement of fluids is called:",
+        "options": [
+          "Conduction",
+          "Convection",
+          "Radiation",
+          "Diffusion"
+        ],
+        "correctAnswer": "Convection"
+      },
+      {
+        "id": "m36",
+        "question": "A refrigerant is a substance used in a heat cycle to:",
+        "options": [
+          "Transfer heat from a low-temperature source to a high-temperature sink",
+          "Generate electricity",
+          "Lubricate moving parts",
+          "Create a chemical reaction"
+        ],
+        "correctAnswer": "Transfer heat from a low-temperature source to a high-temperature sink"
+      },
+      {
+        "id": "m37",
+        "question": "The study of forces on bodies at rest is called:",
+        "options": [
+          "Statics",
+          "Dynamics",
+          "Kinematics",
+          "Kinetics"
+        ],
+        "correctAnswer": "Statics"
+      },
+      {
+        "id": "m38",
+        "question": "Pascal's law applies to:",
+        "options": [
+          "Solids",
+          "Gases",
+          "Confined fluids",
+          "Moving fluids"
+        ],
+        "correctAnswer": "Confined fluids"
+      },
+      {
+        "id": "m39",
+        "question": "Which of these is a common type of pump?",
+        "options": [
+          "Centrifugal",
+          "Reciprocating",
+          "Rotary",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "m40",
+        "question": "Fatigue is the failure of a material under:",
+        "options": [
+          "Static load",
+          "Repeated cyclic loading",
+          "High temperature",
+          "Impact load"
+        ],
+        "correctAnswer": "Repeated cyclic loading"
+      },
+      {
+        "id": "m41",
+        "question": "A gas turbine works on which cycle?",
+        "options": [
+          "Otto cycle",
+          "Diesel cycle",
+          "Rankine cycle",
+          "Brayton cycle"
+        ],
+        "correctAnswer": "Brayton cycle"
+      },
+      {
+        "id": "m42",
+        "question": "What is the purpose of fins on a heat sink?",
+        "options": [
+          "To increase the surface area for heat dissipation",
+          "To strengthen the component",
+          "To reduce weight",
+          "To reduce noise"
+        ],
+        "correctAnswer": "To increase the surface area for heat dissipation"
+      },
+      {
+        "id": "m43",
+        "question": "The property of a material to be drawn into a wire is called:",
+        "options": [
+          "Malleability",
+          "Ductility",
+          "Elasticity",
+          "Plasticity"
+        ],
+        "correctAnswer": "Ductility"
+      },
+      {
+        "id": "m44",
+        "question": "An ideal gas is a theoretical gas composed of particles that have:",
+        "options": [
+          "No volume and no intermolecular forces",
+          "Large volume and strong intermolecular forces",
+          "No volume and strong intermolecular forces",
+          "Large volume and no intermolecular forces"
+        ],
+        "correctAnswer": "No volume and no intermolecular forces"
+      },
+      {
+        "id": "m45",
+        "question": "What is the function of a boiler?",
+        "options": [
+          "To convert water into steam",
+          "To convert steam into water",
+          "To superheat steam",
+          "To cool water"
+        ],
+        "correctAnswer": "To convert water into steam"
+      },
+      {
+        "id": "m46",
+        "question": "Which of the following is a non-destructive testing method?",
+        "options": [
+          "Tensile test",
+          "Hardness test",
+          "Ultrasonic testing",
+          "Impact test"
+        ],
+        "correctAnswer": "Ultrasonic testing"
+      },
+      {
+        "id": "m47",
+        "question": "The 'factor of safety' is the ratio of:",
+        "options": [
+          "Ultimate stress to working stress",
+          "Working stress to ultimate stress",
+          "Breaking stress to ultimate stress",
+          "Ultimate stress to breaking stress"
+        ],
+        "correctAnswer": "Ultimate stress to working stress"
+      },
+      {
+        "id": "m48",
+        "question": "What does HVAC stand for?",
+        "options": [
+          "Heating, Ventilation, and Air Conditioning",
+          "High Voltage Alternating Current",
+          "Heat, Velocity, and Air Circulation",
+          "High Volume Air Compressor"
+        ],
+        "correctAnswer": "Heating, Ventilation, and Air Conditioning"
+      },
+      {
+        "id": "m49",
+        "question": "The 'modulus of elasticity' is a measure of a material's:",
+        "options": [
+          "Stiffness",
+          "Hardness",
+          "Toughness",
+          "Strength"
+        ],
+        "correctAnswer": "Stiffness"
+      },
+      {
+        "id": "m50",
+        "question": "What type of energy is possessed by a body due to its motion?",
+        "options": [
+          "Potential energy",
+          "Kinetic energy",
+          "Chemical energy",
+          "Thermal energy"
+        ],
+        "correctAnswer": "Kinetic energy"
+      }
+    ]
+  },
+  {
+    "id": "electrical-engineering-quiz",
+    "title": "Electrical Engineering",
+    "description": "Quiz for Electrical Engineering Loksewa preparation.",
+    "discipline": "Electrical",
+    "image": "electrical-engineering",
+    "displayStatus": "published",
+    "quizType": "main",
+    "questions": [
+      {
+        "id": "e1",
+        "question": "What is the unit of electrical power?",
+        "options": [
+          "Volt",
+          "Ampere",
+          "Ohm",
+          "Watt"
+        ],
+        "correctAnswer": "Watt"
+      },
+      {
+        "id": "e2",
+        "question": "Ohm's law states that:",
+        "options": [
+          "V = IR",
+          "P = VI",
+          "V = I/R",
+          "I = V/P"
+        ],
+        "correctAnswer": "V = IR"
+      },
+      {
+        "id": "e3",
+        "question": "Which of these is a good conductor of electricity?",
+        "options": [
+          "Glass",
+          "Rubber",
+          "Copper",
+          "Wood"
+        ],
+        "correctAnswer": "Copper"
+      },
+      {
+        "id": "e4",
+        "question": "A transformer is used to:",
+        "options": [
+          "Change AC voltage levels",
+          "Change DC voltage levels",
+          "Convert AC to DC",
+          "Convert DC to AC"
+        ],
+        "correctAnswer": "Change AC voltage levels"
+      },
+      {
+        "id": "e5",
+        "question": "The unit of electrical resistance is:",
+        "options": [
+          "Ohm",
+          "Farad",
+          "Henry",
+          "Siemens"
+        ],
+        "correctAnswer": "Ohm"
+      },
+      {
+        "id": "e6",
+        "question": "What does a capacitor store?",
+        "options": [
+          "Current",
+          "Voltage",
+          "Charge",
+          "Resistance"
+        ],
+        "correctAnswer": "Charge"
+      },
+      {
+        "id": "e7",
+        "question": "The frequency of AC mains in Nepal is:",
+        "options": [
+          "50 Hz",
+          "60 Hz",
+          "100 Hz",
+          "120 Hz"
+        ],
+        "correctAnswer": "50 Hz"
+      },
+      {
+        "id": "e8",
+        "question": "An inductor resists changes in:",
+        "options": [
+          "Voltage",
+          "Current",
+          "Resistance",
+          "Frequency"
+        ],
+        "correctAnswer": "Current"
+      },
+      {
+        "id": "e9",
+        "question": "A diode is a device that allows current to flow in:",
+        "options": [
+          "One direction",
+          "Two directions",
+          "Any direction",
+          "No direction"
+        ],
+        "correctAnswer": "One direction"
+      },
+      {
+        "id": "e10",
+        "question": "A transistor is a:",
+        "options": [
+          "Semiconductor device",
+          "Conductor device",
+          "Insulator device",
+          "Resistor device"
+        ],
+        "correctAnswer": "Semiconductor device"
+      },
+      {
+        "id": "e11",
+        "question": "The filament of an electric bulb is made of:",
+        "options": [
+          "Copper",
+          "Tungsten",
+          "Aluminum",
+          "Nichrome"
+        ],
+        "correctAnswer": "Tungsten"
+      },
+      {
+        "id": "e12",
+        "question": "What is the main function of a fuse in an electrical circuit?",
+        "options": [
+          "To increase the current",
+          "To decrease the current",
+          "To protect the circuit from excessive current",
+          "To store energy"
+        ],
+        "correctAnswer": "To protect the circuit from excessive current"
+      },
+      {
+        "id": "e13",
+        "question": "The unit of capacitance is:",
+        "options": [
+          "Farad",
+          "Henry",
+          "Ohm",
+          "Watt"
+        ],
+        "correctAnswer": "Farad"
+      },
+      {
+        "id": "e14",
+        "question": "In a series circuit, the total resistance is the:",
+        "options": [
+          "Sum of individual resistances",
+          "Reciprocal of the sum of reciprocals",
+          "Average of individual resistances",
+          "Product of individual resistances"
+        ],
+        "correctAnswer": "Sum of individual resistances"
+      },
+      {
+        "id": "e15",
+        "question": "What is an electric motor?",
+        "options": [
+          "A device that converts electrical energy into mechanical energy",
+          "A device that converts mechanical energy into electrical energy",
+          "A device that generates electricity",
+          "A device that stores electricity"
+        ],
+        "correctAnswer": "A device that converts electrical energy into mechanical energy"
+      },
+      {
+        "id": "e16",
+        "question": "The unit of inductance is:",
+        "options": [
+          "Henry",
+          "Farad",
+          "Tesla",
+          "Weber"
+        ],
+        "correctAnswer": "Henry"
+      },
+      {
+        "id": "e17",
+        "question": "Which of the following is a type of electrical generator?",
+        "options": [
+          "DC generator",
+          "AC generator (Alternator)",
+          "Both A and B",
+          "None of the above"
+        ],
+        "correctAnswer": "Both A and B"
+      },
+      {
+        "id": "e18",
+        "question": "The flow of electrons is called:",
+        "options": [
+          "Voltage",
+          "Resistance",
+          "Current",
+          "Power"
+        ],
+        "correctAnswer": "Current"
+      },
+      {
+        "id": "e19",
+        "question": "What is the purpose of an earthing or grounding wire?",
+        "options": [
+          "To complete the circuit",
+          "To provide a path for leakage current to the earth",
+          "To increase the voltage",
+          "To decrease the resistance"
+        ],
+        "correctAnswer": "To provide a path for leakage current to the earth"
+      },
+      {
+        "id": "e20",
+        "question": "A device used to measure current is called an:",
+        "options": [
+          "Ammeter",
+          "Voltmeter",
+          "Ohmmeter",
+          "Wattmeter"
+        ],
+        "correctAnswer": "Ammeter"
+      },
+      {
+        "id": "e21",
+        "question": "In a parallel circuit, which quantity remains the same across all components?",
+        "options": [
+          "Current",
+          "Voltage",
+          "Resistance",
+          "Power"
+        ],
+        "correctAnswer": "Voltage"
+      },
+      {
+        "id": "e22",
+        "question": "The energy consumed by an electrical appliance is measured in:",
+        "options": [
+          "Watts",
+          "Kilowatt-hours (kWh)",
+          "Volts",
+          "Amperes"
+        ],
+        "correctAnswer": "Kilowatt-hours (kWh)"
+      },
+      {
+        "id": "e23",
+        "question": "What is a rectifier used for?",
+        "options": [
+          "To convert AC to DC",
+          "To convert DC to AC",
+          "To step up voltage",
+          "To step down voltage"
+        ],
+        "correctAnswer": "To convert AC to DC"
+      },
+      {
+        "id": "e24",
+        "question": "Which motor is commonly used in ceiling fans?",
+        "options": [
+          "DC series motor",
+          "Universal motor",
+          "Single-phase induction motor",
+          "Synchronous motor"
+        ],
+        "correctAnswer": "Single-phase induction motor"
+      },
+      {
+        "id": "e25",
+        "question": "The magnetic field inside a long solenoid is:",
+        "options": [
+          "Zero",
+          "Uniform",
+          "Non-uniform",
+          "Varies with distance from the axis"
+        ],
+        "correctAnswer": "Uniform"
+      },
+      {
+        "id": "e26",
+        "question": "Fleming's left-hand rule is used to determine the direction of:",
+        "options": [
+          "Induced EMF",
+          "Force on a current-carrying conductor in a magnetic field",
+          "Magnetic flux",
+          "Current in a loop"
+        ],
+        "correctAnswer": "Force on a current-carrying conductor in a magnetic field"
+      },
+      {
+        "id": "e27",
+        "question": "What is the function of a commutator in a DC motor?",
+        "options": [
+          "To convert AC to DC",
+          "To reverse the direction of current in the armature winding",
+          "To increase the speed",
+          "To reduce friction"
+        ],
+        "correctAnswer": "To reverse the direction of current in the armature winding"
+      },
+      {
+        "id": "e28",
+        "question": "A 'step-up' transformer increases:",
+        "options": [
+          "Voltage",
+          "Current",
+          "Power",
+          "Frequency"
+        ],
+        "correctAnswer": "Voltage"
+      },
+      {
+        "id": "e29",
+        "question": "The power factor of a purely resistive circuit is:",
+        "options": [
+          "Zero",
+          "Unity (1)",
+          "Lagging",
+          "Leading"
+        ],
+        "correctAnswer": "Unity (1)"
+      },
+      {
+        "id": "e30",
+        "question": "Insulators are materials that have:",
+        "options": [
+          "High electrical conductivity",
+          "Low electrical resistance",
+          "High electrical resistance",
+          "No electrons"
+        ],
+        "correctAnswer": "High electrical resistance"
+      },
+      {
+        "id": "e31",
+        "question": "What is an LED?",
+        "options": [
+          "A type of transistor",
+          "A light-emitting diode",
+          "A type of laser",
+          "A liquid crystal display"
+        ],
+        "correctAnswer": "A light-emitting diode"
+      },
+      {
+        "id": "e32",
+        "question": "Kirchhoff's Current Law (KCL) states that the sum of currents entering a node is:",
+        "options": [
+          "Equal to the sum of currents leaving the node",
+          "Twice the sum of currents leaving the node",
+          "Half the sum of currents leaving the node",
+          "Zero"
+        ],
+        "correctAnswer": "Equal to the sum of currents leaving the node"
+      },
+      {
+        "id": "e33",
+        "question": "The speed of a synchronous motor depends on:",
+        "options": [
+          "Supply frequency and number of poles",
+          "Load on the motor",
+          "Armature current",
+          "Supply voltage"
+        ],
+        "correctAnswer": "Supply frequency and number of poles"
+      },
+      {
+        "id": "e34",
+        "question": "What is the purpose of a relay in a circuit?",
+        "options": [
+          "To act as a switch controlled by an electrical signal",
+          "To store charge",
+          "To measure voltage",
+          "To regulate current"
+        ],
+        "correctAnswer": "To act as a switch controlled by an electrical signal"
+      },
+      {
+        "id": "e35",
+        "question": "Resistivity is a property of a:",
+        "options": [
+          "Circuit",
+          "Material",
+          "Device",
+          "Component"
+        ],
+        "correctAnswer": "Material"
+      },
+      {
+        "id": "e36",
+        "question": "In a three-phase system, the phases are displaced by:",
+        "options": [
+          "90 degrees",
+          "120 degrees",
+          "180 degrees",
+          "360 degrees"
+        ],
+        "correctAnswer": "120 degrees"
+      },
+      {
+        "id": "e37",
+        "question": "What does an inverter do?",
+        "options": [
+          "Converts DC to AC",
+          "Converts AC to DC",
+          "Steps up DC voltage",
+          "Steps down AC voltage"
+        ],
+        "correctAnswer": "Converts DC to AC"
+      },
+      {
+        "id": "e38",
+        "question": "The unit of magnetic flux is:",
+        "options": [
+          "Tesla",
+          "Weber",
+          "Henry",
+          "Gauss"
+        ],
+        "correctAnswer": "Weber"
+      },
+      {
+        "id": "e39",
+        "question": "Which of these is a logic gate?",
+        "options": [
+          "AND",
+          "OR",
+          "NOT",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "e40",
+        "question": "What is the primary function of a transmission line?",
+        "options": [
+          "To transmit electrical power over long distances",
+          "To generate power",
+          "To store power",
+          "To convert power"
+        ],
+        "correctAnswer": "To transmit electrical power over long distances"
+      },
+      {
+        "id": "e41",
+        "question": "The 'slip' of an induction motor is the difference between:",
+        "options": [
+          "Synchronous speed and rotor speed",
+          "Input power and output power",
+          "Stator current and rotor current",
+          "Supply voltage and induced voltage"
+        ],
+        "correctAnswer": "Synchronous speed and rotor speed"
+      },
+      {
+        "id": "e42",
+        "question": "What material is commonly used as a semiconductor?",
+        "options": [
+          "Silicon",
+          "Copper",
+          "Glass",
+          "Aluminum"
+        ],
+        "correctAnswer": "Silicon"
+      },
+      {
+        "id": "e43",
+        "question": "The potential difference between two points is measured in:",
+        "options": [
+          "Amperes",
+          "Ohms",
+          "Watts",
+          "Volts"
+        ],
+        "correctAnswer": "Volts"
+      },
+      {
+        "id": "e44",
+        "question": "A battery is a source of:",
+        "options": [
+          "AC voltage",
+          "DC voltage",
+          "Resistance",
+          "Frequency"
+        ],
+        "correctAnswer": "DC voltage"
+      },
+      {
+        "id": "e45",
+        "question": "The core of a transformer is laminated to reduce:",
+        "options": [
+          "Hysteresis loss",
+          "Eddy current loss",
+          "Copper loss",
+          "Mechanical loss"
+        ],
+        "correctAnswer": "Eddy current loss"
+      },
+      {
+        "id": "e46",
+        "question": "What is the purpose of a circuit breaker?",
+        "options": [
+          "To automatically interrupt an electrical circuit during an overload or short circuit",
+          "To create a short circuit",
+          "To regulate voltage",
+          "To increase current"
+        ],
+        "correctAnswer": "To automatically interrupt an electrical circuit during an overload or short circuit"
+      },
+      {
+        "id": "e47",
+        "question": "The power in a single-phase AC circuit is given by:",
+        "options": [
+          "P = VI",
+          "P = VIsin(θ)",
+          "P = VIcos(θ)",
+          "P = I²R"
+        ],
+        "correctAnswer": "P = VIcos(θ)"
+      },
+      {
+        "id": "e48",
+        "question": "Which device is used to measure high resistance?",
+        "options": [
+          "Ammeter",
+          "Voltmeter",
+          "Megger (Megohmmeter)",
+          "Galvanometer"
+        ],
+        "correctAnswer": "Megger (Megohmmeter)"
+      },
+      {
+        "id": "e49",
+        "question": "An ideal voltage source has:",
+        "options": [
+          "Zero internal resistance",
+          "Infinite internal resistance",
+          "Variable internal resistance",
+          "A small internal resistance"
+        ],
+        "correctAnswer": "Zero internal resistance"
+      },
+      {
+        "id": "e50",
+        "question": "The phenomenon of generation of electricity from magnetism is called:",
+        "options": [
+          "Electrolysis",
+          "Electromagnetic induction",
+          "Electroplating",
+          "Magnetostriction"
+        ],
+        "correctAnswer": "Electromagnetic induction"
+      }
+    ]
+  },
+  {
+    "id": "computer-engineering-quiz",
+    "title": "Computer Engineering",
+    "description": "Quiz for Computer Engineering Loksewa preparation.",
+    "discipline": "Computer",
+    "image": "computer-engineering",
+    "displayStatus": "published",
+    "quizType": "main",
+    "questions": [
+      {
+        "id": "co1",
+        "question": "Which of these is not a computer programming language?",
+        "options": [
+          "Python",
+          "Java",
+          "HTML",
+          "C++"
+        ],
+        "correctAnswer": "HTML"
+      },
+      {
+        "id": "co2",
+        "question": "What does 'CPU' stand for?",
+        "options": [
+          "Central Processing Unit",
+          "Computer Personal Unit",
+          "Central Program Unit",
+          "Computer Processing Unit"
+        ],
+        "correctAnswer": "Central Processing Unit"
+      },
+      {
+        "id": "co3",
+        "question": "Which data structure uses the LIFO (Last-In, First-Out) principle?",
+        "options": [
+          "Queue",
+          "Stack",
+          "Linked List",
+          "Tree"
+        ],
+        "correctAnswer": "Stack"
+      },
+      {
+        "id": "co4",
+        "question": "What is the main function of an Operating System?",
+        "options": [
+          "To manage hardware and software resources",
+          "To provide a word processing interface",
+          "To run calculations",
+          "To connect to the internet"
+        ],
+        "correctAnswer": "To manage hardware and software resources"
+      },
+      {
+        "id": "co5",
+        "question": "Which of the following is a volatile memory?",
+        "options": [
+          "ROM",
+          "RAM",
+          "SSD",
+          "Hard Disk"
+        ],
+        "correctAnswer": "RAM"
+      },
+      {
+        "id": "co6",
+        "question": "The binary representation of the decimal number 10 is:",
+        "options": [
+          "1010",
+          "1100",
+          "1001",
+          "0110"
+        ],
+        "correctAnswer": "1010"
+      },
+      {
+        "id": "co7",
+        "question": "What is an IP address?",
+        "options": [
+          "A unique address for a computer on a network",
+          "A type of computer hardware",
+          "A programming language",
+          "A computer's serial number"
+        ],
+        "correctAnswer": "A unique address for a computer on a network"
+      },
+      {
+        "id": "co8",
+        "question": "Which of these is a database management system (DBMS)?",
+        "options": [
+          "MySQL",
+          "Photoshop",
+          "Excel",
+          "PowerPoint"
+        ],
+        "correctAnswer": "MySQL"
+      },
+      {
+        "id": "co9",
+        "question": "Object-Oriented Programming is based on the concept of:",
+        "options": [
+          "Procedures",
+          "Functions",
+          "Objects",
+          "Variables"
+        ],
+        "correctAnswer": "Objects"
+      },
+      {
+        "id": "co10",
+        "question": "What does 'HTTP' stand for?",
+        "options": [
+          "HyperText Transfer Protocol",
+          "HyperText Transmission Protocol",
+          "HyperText Transfer Program",
+          "HyperText Transmission Program"
+        ],
+        "correctAnswer": "HyperText Transfer Protocol"
+      },
+      {
+        "id": "co11",
+        "question": "Which protocol is used to send email?",
+        "options": [
+          "FTP",
+          "SMTP",
+          "HTTP",
+          "POP3"
+        ],
+        "correctAnswer": "SMTP"
+      },
+      {
+        "id": "co12",
+        "question": "A compiler is a program that:",
+        "options": [
+          "Translates source code into machine code",
+          "Executes code line by line",
+          "Debugs code",
+          "Edits text files"
+        ],
+        "correctAnswer": "Translates source code into machine code"
+      },
+      {
+        "id": "co13",
+        "question": "Which layer of the OSI model is responsible for routing?",
+        "options": [
+          "Physical Layer",
+          "Data Link Layer",
+          "Network Layer",
+          "Transport Layer"
+        ],
+        "correctAnswer": "Network Layer"
+      },
+      {
+        "id": "co14",
+        "question": "What is a 'firewall' in computer networks?",
+        "options": [
+          "A physical barrier to prevent fire",
+          "A system to prevent unauthorized access to a private network",
+          "A type of computer virus",
+          "A cooling system for CPUs"
+        ],
+        "correctAnswer": "A system to prevent unauthorized access to a private network"
+      },
+      {
+        "id": "co15",
+        "question": "The 'brain' of the computer is the:",
+        "options": [
+          "RAM",
+          "Motherboard",
+          "CPU",
+          "Hard Drive"
+        ],
+        "correctAnswer": "CPU"
+      },
+      {
+        "id": "co16",
+        "question": "Which data structure is best for implementing a priority queue?",
+        "options": [
+          "Stack",
+          "Linked List",
+          "Heap",
+          "Array"
+        ],
+        "correctAnswer": "Heap"
+      },
+      {
+        "id": "co17",
+        "question": "What is 'polymorphism' in OOP?",
+        "options": [
+          "The ability of an object to take on many forms",
+          "The process of hiding implementation details",
+          "The ability to create new classes from existing classes",
+          "The bundling of data and methods"
+        ],
+        "correctAnswer": "The ability of an object to take on many forms"
+      },
+      {
+        "id": "co18",
+        "question": "Which of the following is NOT a web browser?",
+        "options": [
+          "Chrome",
+          "Firefox",
+          "Apache",
+          "Safari"
+        ],
+        "correctAnswer": "Apache"
+      },
+      {
+        "id": "co19",
+        "question": "SQL is a language used for:",
+        "options": [
+          "Styling web pages",
+          "Creating algorithms",
+          "Managing and querying relational databases",
+          "Developing mobile apps"
+        ],
+        "correctAnswer": "Managing and querying relational databases"
+      },
+      {
+        "id": "co20",
+        "question": "What is the time complexity of a binary search algorithm?",
+        "options": [
+          "O(n)",
+          "O(log n)",
+          "O(n²)",
+          "O(1)"
+        ],
+        "correctAnswer": "O(log n)"
+      },
+      {
+        "id": "co21",
+        "question": "Which type of software is designed to harm your computer?",
+        "options": [
+          "Firmware",
+          "Adware",
+          "Malware",
+          "Shareware"
+        ],
+        "correctAnswer": "Malware"
+      },
+      {
+        "id": "co22",
+        "question": "A 'MAC address' is a unique identifier assigned to a:",
+        "options": [
+          "Router",
+          "Network Interface Controller (NIC)",
+          "Switch",
+          "Hub"
+        ],
+        "correctAnswer": "Network Interface Controller (NIC)"
+      },
+      {
+        "id": "co23",
+        "question": "What is 'Cloud Computing'?",
+        "options": [
+          "Storing data on your local computer",
+          "Using a network of remote servers hosted on the Internet to store, manage, and process data",
+          "A type of weather forecasting",
+          "A new type of laptop"
+        ],
+        "correctAnswer": "Using a network of remote servers hosted on the Internet to store, manage, and process data"
+      },
+      {
+        "id": "co24",
+        "question": "The process of finding and fixing errors in code is called:",
+        "options": [
+          "Compiling",
+          "Executing",
+          "Debugging",
+          "Linking"
+        ],
+        "correctAnswer": "Debugging"
+      },
+      {
+        "id": "co25",
+        "question": "What does DNS stand for?",
+        "options": [
+          "Domain Name System",
+          "Data Network Service",
+          "Dynamic Name Service",
+          "Domain Naming Standard"
+        ],
+        "correctAnswer": "Domain Name System"
+      },
+      {
+        "id": "co26",
+        "question": "In networking, what is a 'packet'?",
+        "options": [
+          "A complete message",
+          "A small unit of data transmitted over a network",
+          "A type of network cable",
+          "A network protocol"
+        ],
+        "correctAnswer": "A small unit of data transmitted over a network"
+      },
+      {
+        "id": "co27",
+        "question": "Which of these is an example of a high-level programming language?",
+        "options": [
+          "Assembly language",
+          "Machine code",
+          "Python",
+          "Binary code"
+        ],
+        "correctAnswer": "Python"
+      },
+      {
+        "id": "co28",
+        "question": "The concept of 'inheritance' is a key feature of:",
+        "options": [
+          "Procedural programming",
+          "Functional programming",
+          "Object-Oriented Programming",
+          "Logic programming"
+        ],
+        "correctAnswer": "Object-Oriented Programming"
+      },
+      {
+        "id": "co29",
+        "question": "What is the primary purpose of an algorithm?",
+        "options": [
+          "To provide a step-by-step procedure for solving a problem",
+          "To store data",
+          "To display information",
+          "To manage memory"
+        ],
+        "correctAnswer": "To provide a step-by-step procedure for solving a problem"
+      },
+      {
+        "id": "co30",
+        "question": "Which number system has a base of 16?",
+        "options": [
+          "Binary",
+          "Octal",
+          "Decimal",
+          "Hexadecimal"
+        ],
+        "correctAnswer": "Hexadecimal"
+      },
+      {
+        "id": "co31",
+        "question": "What is 'virtual memory'?",
+        "options": [
+          "A section of RAM that acts as a hard drive",
+          "A memory management technique that provides an 'idealized' abstraction of storage resources",
+          "A type of flash memory",
+          "The cache memory of the CPU"
+        ],
+        "correctAnswer": "A memory management technique that provides an 'idealized' abstraction of storage resources"
+      },
+      {
+        "id": "co32",
+        "question": "A 'bit' in computing is:",
+        "options": [
+          "The smallest unit of data",
+          "A collection of 8 bytes",
+          "A measure of processing speed",
+          "A type of computer chip"
+        ],
+        "correctAnswer": "The smallest unit of data"
+      },
+      {
+        "id": "co33",
+        "question": "Which sorting algorithm has an average time complexity of O(n log n)?",
+        "options": [
+          "Bubble Sort",
+          "Insertion Sort",
+          "Quick Sort",
+          "Selection Sort"
+        ],
+        "correctAnswer": "Quick Sort"
+      },
+      {
+        "id": "co34",
+        "question": "What is the function of a router?",
+        "options": [
+          "To connect devices on the same local network",
+          "To forward data packets between different computer networks",
+          "To convert digital signals to analog signals",
+          "To amplify a network signal"
+        ],
+        "correctAnswer": "To forward data packets between different computer networks"
+      },
+      {
+        "id": "co35",
+        "question": "What does 'GUI' stand for?",
+        "options": [
+          "Graphical User Interface",
+          "General User Interaction",
+          "Graphical Utility Interface",
+          "General Utility Interaction"
+        ],
+        "correctAnswer": "Graphical User Interface"
+      },
+      {
+        "id": "co36",
+        "question": "Which of these is a valid file extension for a C++ source file?",
+        "options": [
+          ".c",
+          ".java",
+          ".py",
+          ".cpp"
+        ],
+        "correctAnswer": ".cpp"
+      },
+      {
+        "id": "co37",
+        "question": "The TCP/IP model has how many layers?",
+        "options": [
+          "4",
+          "5",
+          "7",
+          "3"
+        ],
+        "correctAnswer": "4"
+      },
+      {
+        "id": "co38",
+        "question": "What is 'phishing'?",
+        "options": [
+          "A type of computer virus",
+          "A fraudulent attempt to obtain sensitive information by disguising as a trustworthy entity",
+          "A method of cooling computer components",
+          "A type of network search algorithm"
+        ],
+        "correctAnswer": "A fraudulent attempt to obtain sensitive information by disguising as a trustworthy entity"
+      },
+      {
+        "id": "co39",
+        "question": "What does BIOS stand for?",
+        "options": [
+          "Basic Input/Output System",
+          "Binary Input/Output Service",
+          "Basic Integrated Operating System",
+          "Binary Integrated Open Source"
+        ],
+        "correctAnswer": "Basic Input/Output System"
+      },
+      {
+        "id": "co40",
+        "question": "A 'thread' in computer science is:",
+        "options": [
+          "A complete program",
+          "A lightweight process or a smallest unit of processing",
+          "A type of data cable",
+          "A security protocol"
+        ],
+        "correctAnswer": "A lightweight process or a smallest unit of processing"
+      },
+      {
+        "id": "co41",
+        "question": "Which command is used in Linux to list files and directories?",
+        "options": [
+          "dir",
+          "list",
+          "ls",
+          "show"
+        ],
+        "correctAnswer": "ls"
+      },
+      {
+        "id": "co42",
+        "question": "What is the purpose of cache memory?",
+        "options": [
+          "To store the operating system",
+          "To act as permanent storage",
+          "To provide fast access to frequently used data",
+          "To manage network connections"
+        ],
+        "correctAnswer": "To provide fast access to frequently used data"
+      },
+      {
+        "id": "co43",
+        "question": "The process of converting analog signals to digital signals is called:",
+        "options": [
+          "Modulation",
+          "Demodulation",
+          "Sampling and Quantization",
+          "Encoding"
+        ],
+        "correctAnswer": "Sampling and Quantization"
+      },
+      {
+        "id": "co44",
+        "question": "In object-oriented programming, 'encapsulation' refers to:",
+        "options": [
+          "Bundling data and methods that operate on the data into a single unit",
+          "The ability to have multiple methods with the same name but different parameters",
+          "Creating a new class from an existing class",
+          "Hiding the internal state and requiring all interaction to be performed through an object's methods"
+        ],
+        "correctAnswer": "Hiding the internal state and requiring all interaction to be performed through an object's methods"
+      },
+      {
+        "id": "co45",
+        "question": "What is an 'IDE'?",
+        "options": [
+          "Integrated Development Environment",
+          "Internal Development Engine",
+          "Integrated Design Environment",
+          "Internal Design Engine"
+        ],
+        "correctAnswer": "Integrated Development Environment"
+      },
+      {
+        "id": "co46",
+        "question": "The data structure that organizes data in a hierarchical manner is a:",
+        "options": [
+          "Linked List",
+          "Queue",
+          "Stack",
+          "Tree"
+        ],
+        "correctAnswer": "Tree"
+      },
+      {
+        "id": "co47",
+        "question": "Which logic gate produces a high output (1) only when all of its inputs are high?",
+        "options": [
+          "OR gate",
+          "AND gate",
+          "NOT gate",
+          "XOR gate"
+        ],
+        "correctAnswer": "AND gate"
+      },
+      {
+        "id": "co48",
+        "question": "What is the primary goal of data compression?",
+        "options": [
+          "To increase the size of data",
+          "To reduce the size of data to save space or transmission time",
+          "To encrypt data",
+          "To make data easier to read"
+        ],
+        "correctAnswer": "To reduce the size of data to save space or transmission time"
+      },
+      {
+        "id": "co49",
+        "question": "Which of the following is a key characteristic of 'Big Data'?",
+        "options": [
+          "Volume",
+          "Velocity",
+          "Variety",
+          "All of the above"
+        ],
+        "correctAnswer": "All of the above"
+      },
+      {
+        "id": "co50",
+        "question": "An 'API' is a(n):",
+        "options": [
+          "Application Programming Interface",
+          "Advanced Programming Instruction",
+          "Application Process Interface",
+          "Advanced Process Instruction"
+        ],
+        "correctAnswer": "Application Programming Interface"
+      }
+    ]
+  },
+  {
+    "id": "quiz-1757681192289",
+    "image": "quiz-general",
+    "title": "Simple quiz",
+    "description": "For practice ",
+    "discipline": "Civil",
+    "questions": [
+      {
+        "question": "Hlo how",
+        "options": [
+          "A",
+          "N",
+          "C",
+          "B"
+        ],
+        "correctAnswer": "N",
+        "id": "q-1757681192290-0"
+      },
+      {
+        "question": "Howv hsbsbs ",
+        "options": [
+          "Shsh",
+          "Jdhs",
+          "Sheh",
+          "Sbe"
+        ],
+        "correctAnswer": "Sheh",
+        "id": "q-1757681192290-1"
+      },
+      {
+        "question": "Hlo hi",
+        "options": [
+          "Hshs",
+          "Gsvs",
+          "Sg",
+          "He he"
+        ],
+        "correctAnswer": "Sg",
+        "id": "q-1757681192290-2"
+      },
+      {
+        "question": "Hlo 4",
+        "options": [
+          "B",
+          "Bn",
+          "C",
+          "Bb"
+        ],
+        "correctAnswer": "B",
+        "id": "q-1757681192290-3"
+      },
+      {
+        "question": "Hi 5 ",
+        "options": [
+          "G",
+          "J",
+          "H",
+          "K"
+        ],
+        "correctAnswer": "J",
+        "id": "q-1757681192290-4"
+      },
+      {
+        "question": "Hi 6\n",
+        "options": [
+          "G",
+          "Ja",
+          "Hahsb",
+          "Kaka"
+        ],
+        "correctAnswer": "Hahsb",
+        "id": "q-1757681192290-5"
+      },
+      {
+        "question": "Hi 7",
+        "options": [
+          "Vjjn",
+          "Kjj",
+          "Hjkk",
+          "Jkk"
+        ],
+        "correctAnswer": "Jkk",
+        "id": "q-1757681192290-6"
+      },
+      {
+        "question": "Hi 8",
+        "options": [
+          "Ghjj",
+          "Jjjn",
+          "hhj",
+          "Jj"
+        ],
+        "correctAnswer": "hhj",
+        "id": "q-1757681192290-7"
+      },
+      {
+        "question": "Hjj\n",
+        "options": [
+          "Hjj",
+          "Hh",
+          "Ffc",
+          "Jjj"
+        ],
+        "correctAnswer": "Hh",
+        "id": "q-1757681192290-8"
+      },
+      {
+        "question": "Bjh\nHjj",
+        "options": [
+          "Ghh",
+          "Hhh",
+          "Bbb",
+          "Hh"
+        ],
+        "correctAnswer": "Ghh",
+        "id": "q-1757681192290-9"
+      },
+      {
+        "question": "Bjjn\n",
+        "options": [
+          "Hjj",
+          "Jh",
+          "Hhh",
+          "Hh"
+        ],
+        "correctAnswer": "Hjj",
+        "id": "q-1757681192290-10"
+      },
+      {
+        "question": "Bjh",
+        "options": [
+          "Hhj",
+          "Hhh",
+          "Ggg",
+          "Jj"
+        ],
+        "correctAnswer": "Hhh",
+        "id": "q-1757681192290-11"
+      }
+    ],
+    "displayStatus": "published",
+    "quizType": "simple"
+  },
+  {
+    "id": "quiz-1757693112278",
+    "image": "quiz-general",
+    "title": "Hssb",
+    "description": "Bzbsb",
+    "discipline": "Computer",
+    "questions": [
+      {
+        "question": "Zbsbbs",
+        "options": [
+          "Bz",
+          "Hsbs",
+          "Hshs",
+          "Hsbs"
+        ],
+        "correctAnswer": "Hsbs",
+        "id": "q-1757693112278-0"
+      },
+      {
+        "question": "Nsbsbs\n",
+        "options": [
+          "Bs bs",
+          "Shsb",
+          "Nsn",
+          "Jsm"
+        ],
+        "correctAnswer": "Nsn",
+        "id": "q-1757693112278-1"
+      }
+    ],
+    "displayStatus": "not-showing",
+    "quizType": "simple"
+  }
+]

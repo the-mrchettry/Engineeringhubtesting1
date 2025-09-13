@@ -1,0 +1,2904 @@
+{
+  "courses": [
+    {
+      "id": "engineering-all",
+      "name": "Engineering All",
+      "icon": "Lightbulb",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "eng-all-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "eng-all-sem-1-qb",
+              "name": "Question Bank SEM-1",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "eng-all-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "eng-all-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                },
+                {
+                  "id": "notes-1757684453488",
+                  "name": "New notes",
+                  "type": "notes"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "eng-all-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "eng-all-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "eng-all-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "eng-all-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "eng-all-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "eng-all-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "eng-all-sem-2-qb",
+              "name": "Question Bank SEM-2",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "eng-all-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "eng-all-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "eng-all-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "eng-all-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "eng-all-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "eng-all-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "eng-all-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civil-engineering",
+      "name": "Civil Engineering",
+      "icon": "HardHat",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "civil-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-1-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-1-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "civil-sem-1-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-1-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "civil-sem-1-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-1-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "civil-sem-1-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-1-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "civil-sem-1-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-1-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "civil-sem-1-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-1-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "civil-sem-1-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-1-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "civil-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-2-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-2-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "civil-sem-2-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-2-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-2-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "civil-sem-2-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-2-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-2-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "civil-sem-2-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-2-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-2-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "civil-sem-2-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-2-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "materials": [
+            {
+              "id": "civil-sem-3-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-3-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-3-sub-1",
+              "name": "Engineering Mathematics III",
+              "materials": [
+                {
+                  "id": "civil-sem-3-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-3-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-3-sub-2",
+              "name": "Surveying II",
+              "materials": [
+                {
+                  "id": "civil-sem-3-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-3-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-3-sub-3",
+              "name": "Strength of Materials",
+              "materials": [
+                {
+                  "id": "civil-sem-3-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-3-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-3-sub-4",
+              "name": "Hydraulics I",
+              "materials": [
+                {
+                  "id": "civil-sem-3-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-3-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-3-sub-5",
+              "name": "Soil Mechanics I",
+              "materials": [
+                {
+                  "id": "civil-sem-3-sub-5-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-3-sub-5-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "materials": [
+            {
+              "id": "civil-sem-4-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-4-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-4-sub-1",
+              "name": "Building Construction",
+              "materials": [
+                {
+                  "id": "civil-sem-4-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-4-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-4-sub-2",
+              "name": "Surveying III",
+              "materials": [
+                {
+                  "id": "civil-sem-4-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-4-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-4-sub-3",
+              "name": "Theory of Structures",
+              "materials": [
+                {
+                  "id": "civil-sem-4-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-4-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-4-sub-4",
+              "name": "Hydraulics II",
+              "materials": [
+                {
+                  "id": "civil-sem-4-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-4-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-4-sub-5",
+              "name": "Soil Mechanics II",
+              "materials": [
+                {
+                  "id": "civil-sem-4-sub-5-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-4-sub-5-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "materials": [
+            {
+              "id": "civil-sem-5-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-5-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-5-sub-1",
+              "name": "RCC Design",
+              "materials": [
+                {
+                  "id": "civil-sem-5-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-5-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-5-sub-2",
+              "name": "Transportation Engineering I",
+              "materials": [
+                {
+                  "id": "civil-sem-5-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-5-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-5-sub-3",
+              "name": "Water Supply Engineering",
+              "materials": [
+                {
+                  "id": "civil-sem-5-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-5-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-5-sub-4",
+              "name": "Estimating and Costing I",
+              "materials": [
+                {
+                  "id": "civil-sem-5-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-5-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "materials": [
+            {
+              "id": "civil-sem-6-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "civil-sem-6-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "civil-sem-6-sub-1",
+              "name": "Design of Steel and Timber Structures",
+              "materials": [
+                {
+                  "id": "civil-sem-6-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-6-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-6-sub-2",
+              "name": "Transportation Engineering II",
+              "materials": [
+                {
+                  "id": "civil-sem-6-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-6-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-6-sub-3",
+              "name": "Sanitary Engineering",
+              "materials": [
+                {
+                  "id": "civil-sem-6-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-6-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-6-sub-4",
+              "name": "Estimating and Costing II",
+              "materials": [
+                {
+                  "id": "civil-sem-6-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-6-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "civil-sem-6-sub-5",
+              "name": "Project Management",
+              "materials": [
+                {
+                  "id": "civil-sem-6-sub-5-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "civil-sem-6-sub-5-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computer-engineering",
+      "name": "Computer Engineering",
+      "icon": "CircuitBoard",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "comp-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-1-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            },
+            {
+              "id": "custom-mini-solution-kishan--1757714929718",
+              "name": "Mini notes Survey",
+              "type": "custom-mini-solution-kishan-"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-1-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "comp-sem-1-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-1-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "comp-sem-1-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-1-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "comp-sem-1-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-1-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "comp-sem-1-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-1-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "comp-sem-1-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-1-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "comp-sem-1-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-1-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "comp-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-2-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-2-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "comp-sem-2-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-2-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-2-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "comp-sem-2-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-2-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-2-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "comp-sem-2-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-2-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-2-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "comp-sem-2-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-2-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "materials": [
+            {
+              "id": "comp-sem-3-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-3-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-3-sub-1",
+              "name": "Engineering Mathematics III",
+              "materials": [
+                {
+                  "id": "comp-sem-3-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-3-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-3-sub-2",
+              "name": "Object Oriented Programming in C++",
+              "materials": [
+                {
+                  "id": "comp-sem-3-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-3-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-3-sub-3",
+              "name": "Data Structure and Algorithm",
+              "materials": [
+                {
+                  "id": "comp-sem-3-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-3-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-3-sub-4",
+              "name": "Digital Logic",
+              "materials": [
+                {
+                  "id": "comp-sem-3-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-3-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "materials": [
+            {
+              "id": "comp-sem-4-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-4-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-4-sub-1",
+              "name": "Microprocessor",
+              "materials": [
+                {
+                  "id": "comp-sem-4-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-4-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-4-sub-2",
+              "name": "Database Management System",
+              "materials": [
+                {
+                  "id": "comp-sem-4-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-4-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-4-sub-3",
+              "name": "Computer Architecture",
+              "materials": [
+                {
+                  "id": "comp-sem-4-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-4-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-4-sub-4",
+              "name": "Web Technology I",
+              "materials": [
+                {
+                  "id": "comp-sem-4-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-4-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "materials": [
+            {
+              "id": "comp-sem-5-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-5-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-5-sub-1",
+              "name": "Computer Networks",
+              "materials": [
+                {
+                  "id": "comp-sem-5-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-5-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-5-sub-2",
+              "name": "Operating System",
+              "materials": [
+                {
+                  "id": "comp-sem-5-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-5-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-5-sub-3",
+              "name": "Java Programming I",
+              "materials": [
+                {
+                  "id": "comp-sem-5-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-5-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-5-sub-4",
+              "name": "Cryptography",
+              "materials": [
+                {
+                  "id": "comp-sem-5-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-5-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "materials": [
+            {
+              "id": "comp-sem-6-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "comp-sem-6-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "comp-sem-6-sub-1",
+              "name": "Software Engineering",
+              "materials": [
+                {
+                  "id": "comp-sem-6-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-6-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-6-sub-2",
+              "name": "Web Technology II",
+              "materials": [
+                {
+                  "id": "comp-sem-6-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-6-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-6-sub-3",
+              "name": "Java Programming II",
+              "materials": [
+                {
+                  "id": "comp-sem-6-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-6-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-6-sub-4",
+              "name": "Project Management",
+              "materials": [
+                {
+                  "id": "comp-sem-6-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-6-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "comp-sem-6-sub-5",
+              "name": "Major Project",
+              "materials": [
+                {
+                  "id": "comp-sem-6-sub-5-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "comp-sem-6-sub-5-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrical-engineering",
+      "name": "Electrical Engineering",
+      "icon": "Zap",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "elec-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-1-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-1-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "elec-sem-1-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-1-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "elec-sem-1-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-1-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "elec-sem-1-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-1-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "elec-sem-1-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-1-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "elec-sem-1-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-1-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "elec-sem-1-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-1-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "elec-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-2-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-2-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "elec-sem-2-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-2-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-2-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "elec-sem-2-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-2-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-2-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "elec-sem-2-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-2-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-2-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "elec-sem-2-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-2-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "materials": [
+            {
+              "id": "elec-sem-3-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-3-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-3-sub-1",
+              "name": "Engineering Mathematics III",
+              "materials": [
+                {
+                  "id": "elec-sem-3-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-3-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-3-sub-2",
+              "name": "Electric Circuits II",
+              "materials": [
+                {
+                  "id": "elec-sem-3-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-3-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-3-sub-3",
+              "name": "Electrical Machines I",
+              "materials": [
+                {
+                  "id": "elec-sem-3-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-3-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-3-sub-4",
+              "name": "Digital Electronics",
+              "materials": [
+                {
+                  "id": "elec-sem-3-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-3-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "materials": [
+            {
+              "id": "elec-sem-4-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-4-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-4-sub-1",
+              "name": "Power System I",
+              "materials": [
+                {
+                  "id": "elec-sem-4-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-4-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-4-sub-2",
+              "name": "Electrical Machines II",
+              "materials": [
+                {
+                  "id": "elec-sem-4-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-4-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-4-sub-3",
+              "name": "Microprocessor",
+              "materials": [
+                {
+                  "id": "elec-sem-4-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-4-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-4-sub-4",
+              "name": "Instrumentation I",
+              "materials": [
+                {
+                  "id": "elec-sem-4-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-4-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "materials": [
+            {
+              "id": "elec-sem-5-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-5-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-5-sub-1",
+              "name": "Power System II",
+              "materials": [
+                {
+                  "id": "elec-sem-5-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-5-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-5-sub-2",
+              "name": "Control System",
+              "materials": [
+                {
+                  "id": "elec-sem-5-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-5-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-5-sub-3",
+              "name": "Power Electronics",
+              "materials": [
+                {
+                  "id": "elec-sem-5-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-5-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-5-sub-4",
+              "name": "Electrical Design, Est & Costing",
+              "materials": [
+                {
+                  "id": "elec-sem-5-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-5-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "materials": [
+            {
+              "id": "elec-sem-6-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "elec-sem-6-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "elec-sem-6-sub-1",
+              "name": "Switchgear and Protection",
+              "materials": [
+                {
+                  "id": "elec-sem-6-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-6-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-6-sub-2",
+              "name": "Project Management",
+              "materials": [
+                {
+                  "id": "elec-sem-6-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-6-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-6-sub-3",
+              "name": "Electrical Repair and Maintenance",
+              "materials": [
+                {
+                  "id": "elec-sem-6-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-6-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "elec-sem-6-sub-4",
+              "name": "Major Project",
+              "materials": [
+                {
+                  "id": "elec-sem-6-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "elec-sem-6-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechanical-engineering",
+      "name": "Mechanical Engineering",
+      "icon": "Cog",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "mech-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-1-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-1-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "mech-sem-1-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-1-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "mech-sem-1-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-1-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "mech-sem-1-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-1-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "mech-sem-1-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-1-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "mech-sem-1-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-1-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "mech-sem-1-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-1-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "mech-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-2-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-2-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "mech-sem-2-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-2-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-2-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "mech-sem-2-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-2-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-2-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "mech-sem-2-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-2-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-2-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "mech-sem-2-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-2-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "materials": [
+            {
+              "id": "mech-sem-3-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-3-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-3-sub-1",
+              "name": "Engineering Mathematics III",
+              "materials": [
+                {
+                  "id": "mech-sem-3-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-3-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-3-sub-2",
+              "name": "Thermodynamics",
+              "materials": [
+                {
+                  "id": "mech-sem-3-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-3-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-3-sub-3",
+              "name": "Strength of Materials",
+              "materials": [
+                {
+                  "id": "mech-sem-3-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-3-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-3-sub-4",
+              "name": "Manufacturing Technology I",
+              "materials": [
+                {
+                  "id": "mech-sem-3-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-3-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "materials": [
+            {
+              "id": "mech-sem-4-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-4-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-4-sub-1",
+              "name": "Fluid Mechanics",
+              "materials": [
+                {
+                  "id": "mech-sem-4-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-4-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-4-sub-2",
+              "name": "Theory of Machines",
+              "materials": [
+                {
+                  "id": "mech-sem-4-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-4-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-4-sub-3",
+              "name": "Manufacturing Technology II",
+              "materials": [
+                {
+                  "id": "mech-sem-4-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-4-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-4-sub-4",
+              "name": "Electrical Technology",
+              "materials": [
+                {
+                  "id": "mech-sem-4-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-4-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "materials": [
+            {
+              "id": "mech-sem-5-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-5-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-5-sub-1",
+              "name": "Machine Design",
+              "materials": [
+                {
+                  "id": "mech-sem-5-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-5-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-5-sub-2",
+              "name": "IC Engines",
+              "materials": [
+                {
+                  "id": "mech-sem-5-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-5-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-5-sub-3",
+              "name": "Industrial Engineering",
+              "materials": [
+                {
+                  "id": "mech-sem-5-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-5-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-5-sub-4",
+              "name": "Metrology",
+              "materials": [
+                {
+                  "id": "mech-sem-5-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-5-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "materials": [
+            {
+              "id": "mech-sem-6-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "mech-sem-6-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "mech-sem-6-sub-1",
+              "name": "Automobile Technology",
+              "materials": [
+                {
+                  "id": "mech-sem-6-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-6-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-6-sub-2",
+              "name": "Refrigeration and Air Conditioning",
+              "materials": [
+                {
+                  "id": "mech-sem-6-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-6-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-6-sub-3",
+              "name": "Project Management",
+              "materials": [
+                {
+                  "id": "mech-sem-6-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-6-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "mech-sem-6-sub-4",
+              "name": "Major Project",
+              "materials": [
+                {
+                  "id": "mech-sem-6-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "mech-sem-6-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geomatics-engineering",
+      "name": "Geomatics Engineering",
+      "icon": "Globe",
+      "semesters": [
+        {
+          "id": 1,
+          "materials": [
+            {
+              "id": "geo-sem-1-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-1-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-1-math-1",
+              "name": "Engineering Mathematics-I",
+              "materials": [
+                {
+                  "id": "geo-sem-1-math-1-note",
+                  "name": "Math I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-math-1-sol",
+                  "name": "Math I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-1-phy-1",
+              "name": "Engineering Physics-I",
+              "materials": [
+                {
+                  "id": "geo-sem-1-phy-1-note",
+                  "name": "Physics I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-phy-1-sol",
+                  "name": "Physics I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-1-chem-1",
+              "name": "Engineering Chemistry-I",
+              "materials": [
+                {
+                  "id": "geo-sem-1-chem-1-note",
+                  "name": "Chemistry I Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-chem-1-sol",
+                  "name": "Chemistry I Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-1-comp-app",
+              "name": "Computer Application",
+              "materials": [
+                {
+                  "id": "geo-sem-1-comp-app-note",
+                  "name": "Computer App Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-comp-app-sol",
+                  "name": "Computer App Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-1-app-nep",
+              "name": "Applied Nepali",
+              "materials": [
+                {
+                  "id": "geo-sem-1-app-nep-note",
+                  "name": "Nepali Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-app-nep-sol",
+                  "name": "Nepali Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-1-app-eng",
+              "name": "Application English",
+              "materials": [
+                {
+                  "id": "geo-sem-1-app-eng-note",
+                  "name": "English Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-1-app-eng-sol",
+                  "name": "English Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "materials": [
+            {
+              "id": "geo-sem-2-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-2-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-2-app-mech",
+              "name": "Applied Mechanics",
+              "materials": [
+                {
+                  "id": "geo-sem-2-app-mech-note",
+                  "name": "App Mechanics Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-2-app-mech-sol",
+                  "name": "App Mechanics Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-2-phy-2",
+              "name": "Engineering Physics-II",
+              "materials": [
+                {
+                  "id": "geo-sem-2-phy-2-note",
+                  "name": "Physics II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-2-phy-2-sol",
+                  "name": "Physics II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-2-chem-2",
+              "name": "Engineering Chemistry-II",
+              "materials": [
+                {
+                  "id": "geo-sem-2-chem-2-note",
+                  "name": "Chemistry II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-2-chem-2-sol",
+                  "name": "Chemistry II Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-2-math-2",
+              "name": "Engineering Mathematics-II",
+              "materials": [
+                {
+                  "id": "geo-sem-2-math-2-note",
+                  "name": "Math II Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-2-math-2-sol",
+                  "name": "Math II Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "materials": [
+            {
+              "id": "geo-sem-3-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-3-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-3-sub-1",
+              "name": "Engineering Mathematics III",
+              "materials": [
+                {
+                  "id": "geo-sem-3-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-3-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-3-sub-2",
+              "name": "Surveying II",
+              "materials": [
+                {
+                  "id": "geo-sem-3-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-3-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-3-sub-3",
+              "name": "Photogrammetry I",
+              "materials": [
+                {
+                  "id": "geo-sem-3-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-3-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-3-sub-4",
+              "name": "GIS I",
+              "materials": [
+                {
+                  "id": "geo-sem-3-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-3-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "materials": [
+            {
+              "id": "geo-sem-4-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-4-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-4-sub-1",
+              "name": "Surveying III",
+              "materials": [
+                {
+                  "id": "geo-sem-4-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-4-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-4-sub-2",
+              "name": "Remote Sensing I",
+              "materials": [
+                {
+                  "id": "geo-sem-4-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-4-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-4-sub-3",
+              "name": "Database Management System",
+              "materials": [
+                {
+                  "id": "geo-sem-4-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-4-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-4-sub-4",
+              "name": "Cartography",
+              "materials": [
+                {
+                  "id": "geo-sem-4-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-4-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "materials": [
+            {
+              "id": "geo-sem-5-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-5-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-5-sub-1",
+              "name": "Geodesy",
+              "materials": [
+                {
+                  "id": "geo-sem-5-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-5-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-5-sub-2",
+              "name": "GIS II",
+              "materials": [
+                {
+                  "id": "geo-sem-5-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-5-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-5-sub-3",
+              "name": "Photogrammetry II",
+              "materials": [
+                {
+                  "id": "geo-sem-5-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-5-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-5-sub-4",
+              "name": "Remote Sensing II",
+              "materials": [
+                {
+                  "id": "geo-sem-5-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-5-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "materials": [
+            {
+              "id": "geo-sem-6-syllabus",
+              "name": "Syllabus",
+              "type": "syllabus"
+            },
+            {
+              "id": "geo-sem-6-qb",
+              "name": "Question Bank",
+              "type": "question_bank"
+            }
+          ],
+          "subjects": [
+            {
+              "id": "geo-sem-6-sub-1",
+              "name": "Cadastral Surveying",
+              "materials": [
+                {
+                  "id": "geo-sem-6-sub-1-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-6-sub-1-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-6-sub-2",
+              "name": "Project Management",
+              "materials": [
+                {
+                  "id": "geo-sem-6-sub-2-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-6-sub-2-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-6-sub-3",
+              "name": "Digital Image Processing",
+              "materials": [
+                {
+                  "id": "geo-sem-6-sub-3-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-6-sub-3-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            },
+            {
+              "id": "geo-sem-6-sub-4",
+              "name": "Major Project",
+              "materials": [
+                {
+                  "id": "geo-sem-6-sub-4-note",
+                  "name": "Note",
+                  "type": "notes"
+                },
+                {
+                  "id": "geo-sem-6-sub-4-sol",
+                  "name": "Solution",
+                  "type": "solution"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

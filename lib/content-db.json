@@ -1,0 +1,2338 @@
+{
+  "importantFiles": {
+    "academic-calendar": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    }
+  },
+  "courseMaterials": {
+    "eng-all-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "eng-all-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-3-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-4-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-5-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "civil-sem-6-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-3-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-4-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-5-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "comp-sem-6-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-3-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-4-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-5-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "elec-sem-6-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-3-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-4-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-5-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "mech-sem-6-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-math-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-math-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-math-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-math-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-phy-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-phy-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-phy-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-phy-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-chem-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-chem-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-chem-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-chem-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-comp-app-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-comp-app-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-comp-app-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-comp-app-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-nep-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-nep-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-nep-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-nep-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-eng-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-eng-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-eng-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-1-app-eng-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-app-mech-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-app-mech-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-app-mech-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-app-mech-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-phy-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-phy-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-phy-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-phy-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-chem-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-chem-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-chem-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-chem-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-math-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-math-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-math-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-2-math-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-3-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-4-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-5-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-syllabus": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-qb": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-1-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-1-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-1-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-1-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-2-note-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-2-note-2": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-2-note-3": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "geo-sem-6-sub-2-sol-1": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    },
+    "custom-mini-solution-kishan--1757714929718": {
+      "url": "",
+      "isComingSoon": true,
+      "statusText": "Coming Soon"
+    }
+  },
+  "mcqLinks": {},
+  "oldQuestionLinks": {}
+}

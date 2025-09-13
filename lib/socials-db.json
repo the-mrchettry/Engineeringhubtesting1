@@ -1,0 +1,17 @@
+{
+  "followUs": {
+    "facebook": "https://www.facebook.com/cyberdavid04",
+    "instagram": "https://www.instagram.com/cyber_david04",
+    "twitter": "https://www.twitter.com/cyber_david04",
+    "whatsapp": "https://wa.me/9748240918"
+  },
+  "followGroup": {
+    "facebookPage": "https://www.facebook.com/share/1BeRpvJw5m/",
+    "whatsappGroup": "#"
+  },
+  "floatingButton": {
+    "enabled": true,
+    "url": "https://www.facebook.com/share/1BeRpvJw5m/",
+    "app": "facebook"
+  }
+}

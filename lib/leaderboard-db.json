@@ -1,0 +1,20 @@
+[
+  {
+    "userId": "ADMIN01",
+    "name": "Admin User",
+    "score": 6.4,
+    "correct": 11,
+    "incorrect": 39,
+    "time": "00:50",
+    "discipline": "Civil"
+  },
+  {
+    "userId": "EH3094",
+    "name": "Kishan Bahadur Raut",
+    "score": 100,
+    "correct": 50,
+    "incorrect": 0,
+    "time": "05:00",
+    "discipline": "Civil"
+  }
+]

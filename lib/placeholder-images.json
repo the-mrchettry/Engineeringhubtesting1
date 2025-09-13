@@ -1,0 +1,61 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Engineering logo",
+      "imageUrl": "https://i.ibb.co/V5X9gjs/IMG-20250908-101527-removebg-preview.png",
+      "imageHint": "engineering logo",
+      "width": 140,
+      "height": 140
+    },
+    {
+      "id": "favicon",
+      "description": "Browser tab icon",
+      "imageUrl": "https://i.ibb.co/V5X9gjs/IMG-20250908-101527-removebg-preview.png",
+      "imageHint": "site icon",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "ctevt-hero",
+      "description": "A student studying engineering diagrams.",
+      "imageUrl": "https://i.ibb.co/V3ZNe3o/ctevt-hero.png",
+      "imageHint": "engineering student",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "id": "loksewa-hero",
+      "description": "A person taking a competitive exam.",
+      "imageUrl": "https://i.ibb.co/sC5Xz8J/loksewa-hero.png",
+      "imageHint": "exam test",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "id": "quiz-general",
+      "description": "Question marks on a vibrant background.",
+      "imageUrl": "https://i.ibb.co/pnpDRvQ/quiz-general.png",
+      "imageHint": "question mark",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "id": "ai-learning",
+      "description": "A futuristic brain with connecting nodes.",
+      "imageUrl": "https://i.ibb.co/L4ZfA8H/ai-learning.png",
+      "imageHint": "AI brain",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "id": "author-photo",
+      "description": "A portrait of the site author.",
+      "imageUrl": "https://i.ibb.co/8npmfBfR/D3-A432-BF-E530-4-AA1-BF30-201307149-F13.jpg",
+      "imageHint": "man portrait",
+      "width": 160,
+      "height": 160
+    }
+  ]
+}
